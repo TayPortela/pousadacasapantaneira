@@ -197,7 +197,7 @@
 <link rel="alternate" hreflang="en" href="https://www.pousadacasapantaneira.com.br/en/">
 <link rel="alternate" hreflang="x-default" href="https://www.pousadacasapantaneira.com.br/">
 <link rel="canonical" href="https://www.pousadacasapantaneira.com.br/en/">
-<style>.language-switch{font-size:12px;white-space:nowrap;color:var(--green);font-weight:bold}.language-switch a{text-decoration:underline}.language-switch [aria-current]{color:#97763f}@media(max-width:480px){.top .wrap{gap:8px}.language-switch{font-size:11px}}</style>
+<style>.language-switch{position:relative;flex:none;color:var(--green);font-size:13px;margin-left:auto}.language-switch summary{display:flex;align-items:center;gap:7px;cursor:pointer;list-style:none;padding:8px 4px}.language-switch summary::-webkit-details-marker{display:none}.language-switch .flag{font-size:22px;line-height:1;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}.language-arrow{width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-top:-4px}.language-switch[open] .language-arrow{transform:rotate(225deg);margin-top:3px}.language-options{position:absolute;right:0;top:100%;background:#fffef9;border:1px solid #ddd9cd;box-shadow:0 4px 14px #0002;min-width:145px;padding:5px;z-index:30}.language-options a{display:flex;align-items:center;gap:8px;padding:9px;white-space:nowrap}.language-options a:hover,.language-options a[aria-current]{background:#eaece4}.top .wrap{gap:12px}nav{gap:14px}@media(max-width:1000px) and (min-width:801px){nav{gap:8px;font-size:12px}.top .wrap{gap:8px}.top .btn{padding:12px}}@media(max-width:800px){.language-switch{margin-left:0}.menu-toggle{margin-left:auto}}</style>
 </head>
 
 <body>
@@ -205,7 +205,7 @@
    <div class="wrap">
       <a class="brand" href="#inicio" aria-label="Casa Pantaneira — home">
          <img src="/img/Logo Pousada Casa Pantaneira.png" alt="Pousada Casa Pantaneira logo" class="brand-logo"></a>
-         <div class="language-switch" aria-label="Language"><a href="/" data-language>PT</a> | <span aria-current="page">EN</span></div>
+         
          <button class="menu-toggle" aria-label="Open menu" id="menu">☰</button>
          <nav id="nav">
             <a href="#pesca">Sport Fishing</a>
@@ -218,6 +218,7 @@
             <a href="#localizacao">Getting Here</a>
             <button class="btn reserve">Book Now</button>
          </nav>
+         <details class="language-switch"><summary aria-label="Select language"><span class="flag us" aria-hidden="true">🇺🇸</span><span class="language-arrow" aria-hidden="true"></span></summary><div class="language-options"><a href="/" data-language ><span class="flag">🇧🇷</span> Português</a><a href="/en/" data-language aria-current="page"><span class="flag">🇺🇸</span> English</a></div></details>
       </div>
    </header>
 <main>
