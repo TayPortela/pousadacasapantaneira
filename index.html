@@ -193,6 +193,11 @@
       @media(max-width:800px){.card .photo{height:280px;min-height:280px}.gallery .photo{height:260px;min-height:260px}}
    </style>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate" hreflang="pt-BR" href="https://www.pousadacasapantaneira.com.br/">
+<link rel="alternate" hreflang="en" href="https://www.pousadacasapantaneira.com.br/en/">
+<link rel="alternate" hreflang="x-default" href="https://www.pousadacasapantaneira.com.br/">
+<link rel="canonical" href="https://www.pousadacasapantaneira.com.br/">
+<style>.language-switch{font-size:12px;white-space:nowrap;color:var(--green);font-weight:bold}.language-switch a{text-decoration:underline}.language-switch [aria-current]{color:#97763f}@media(max-width:480px){.top .wrap{gap:8px}.language-switch{font-size:11px}}</style>
 </head>
 
 <body>
@@ -200,6 +205,7 @@
    <div class="wrap">
       <a class="brand" href="#inicio" aria-label="Casa Pantaneira — início">
          <img src="img/Logo Pousada Casa Pantaneira.png" alt="Logo original da Pousada Casa Pantaneira" class="brand-logo"></a>
+         <div class="language-switch" aria-label="Idioma"><span aria-current="page">PT</span> | <a href="/en/" data-language>EN</a></div>
          <button class="menu-toggle" aria-label="Abrir menu" id="menu">☰</button>
          <nav id="nav">
             <a href="#pesca">Pesca esportiva</a>
@@ -657,6 +663,7 @@ function placeholder(el,key){
             postForm.submit();
             setTimeout(consultar,900);
          });
+document.querySelectorAll('[data-language]').forEach(a=>{a.href=a.getAttribute('href')+location.search+location.hash;});
 </script>
 </body>
 </html>
