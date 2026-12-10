@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="en">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width,initial-scale=1">
+   <meta name="description" content="Sport fishing in Brazil’s Pantanal on the São Lourenço River. Discover the experiences, facilities and local cuisine at Pousada Casa Pantaneira.">
+   <title>Pousada Casa Pantaneira | Sport Fishing in the Pantanal</title>
+   
+   <style>
+      :root{--green:#163c2f;
+            --dark:#102b22;
+            --cream:#f7f5ef;
+            --gold:#b69b65;
+            --text:#24352d}
+            *{box-sizing:border-box}
+      html{scroll-behavior:smooth}
+      body{margin:0;
+         font-family:Arial,Helvetica,sans-serif;
+         color:var(--text);
+         background:var(--cream);
+         line-height:1.65}
+      a{text-decoration:none;
+         color:inherit}
+      button,input{font:inherit}
+      button{cursor:pointer}
+      .wrap{max-width:1160px;
+            margin:auto;
+            padding:0 24px}
+      .top{position:sticky;
+            top:0;
+            z-index:20;
+            background:#fffef9f5;
+            border-bottom:1px solid #ddd9cd}
+      .top .wrap{display:flex;
+            align-items:center;
+            justify-content:space-between;
+            min-height:76px;
+            gap:20px}
+      .brand{font-family:Georgia,serif;
+            font-size:23px;
+            color:var(--green);
+            font-weight:bold;
+            line-height:1.1}
+      .brand small{display:block;
+            font:10px Arial;
+            letter-spacing:3px;
+            margin-top:5px}
+      nav{display:flex;
+            gap:20px;
+            align-items:center;
+            font-size:13px}
+      nav a:hover{color:#97763f}
+      .btn{display:inline-block;
+            border:0;
+            border-radius:3px;
+            padding:14px 24px;
+            background:var(--green);
+            color:white;
+            font-weight:bold;
+            font-size:13px;
+            letter-spacing:.3px}
+      .btn:hover{background:#245b47}
+      .btn.alt{background:var(--gold);
+               color:#17251e}
+      .hero{min-height:690px;
+            display:flex;
+            align-items:center;
+            position:relative;
+            color:#fff;
+            background:linear-gradient(90deg,#0a211bd9,#0a211b44),linear-gradient(120deg,#2b5144,#778f7e)}
+      .hero.has-img{background-size:cover;
+                    background-position:center}
+      .hero .wrap{width:100%;
+                  padding-top:90px;
+                  padding-bottom:90px}
+      .eyebrow{text-transform:uppercase;
+               letter-spacing:3px;
+               font-size:11px;
+               font-weight:bold;
+               color:var(--gold)}
+      .hero .eyebrow{color:#dfc88f}
+      h1,h2,h3{font-family:Georgia,'Times New Roman',serif;
+               font-weight:normal;
+                     line-height:1.13}
+      h1{font-size:clamp(45px,6vw,83px);
+         max-width:800px;
+         margin:20px 0}
+      h2{font-size:clamp(33px,4vw,54px);
+         margin:12px 0 25px}
+      h3{font-size:27px;margin:12px 0}
+      .hero p{max-width:550px;font-size:18px;margin-bottom:30px}
+      section{padding:95px 0}
+      .intro{text-align:center;max-width:760px;margin:0 auto 55px}
+      .intro p{color:#617167}
+      .split{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}
+      .split p{max-width:520px}
+      .photo{min-height:370px;
+            background:linear-gradient(135deg,#d2d7ca,#9aaa9b);
+            position:relative;
+            overflow:hidden;
+            border-radius:3px}
+      .photo img{width:100%;
+               height:100%;
+               position:absolute;
+               inset:0;
+               object-fit:cover}
+      .photo .placeholder{position:absolute;
+                        inset:0;
+                        display:flex;
+                        flex-direction:column;
+                        align-items:center;
+                        justify-content:center;
+                        text-align:center;
+                        padding:25px;
+                        color:#3f584a;
+                        font-size:13px}
+      .placeholder strong{font:27px Georgia;margin-bottom:10px}
+      .soft{background:#eaece4}
+      .dark{background:var(--dark);color:white}
+      .dark p{color:#d5e0d9}
+      .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+      .card{background:white}
+      .card .photo{min-height:240px}
+      .card .body{padding:24px}
+      .card p{font-size:14px;color:#647268}
+      .feature-list{padding-left:20px}
+      .feature-list li{margin:8px 0}
+      .package{border:1px solid #cdd4ca;padding:35px;background:#fff}
+      .package ul{columns:2;gap:35px;padding-left:20px}
+      .package li{margin-bottom:12px}
+      .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+      .gallery .photo{min-height:225px;cursor:pointer}
+      .gallery .photo:hover{filter:brightness(.93)}
+      .map iframe{width:100%;height:410px;border:0;border-radius:4px}
+      .center{text-align:center}
+      .cta{padding:85px 0}
+      .cta p{max-width:620px;margin:0 auto 25px}
+      .footer{padding:30px 0;background:#0b221b;color:#cbd7d0;font-size:12px}
+      .footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+      .modal{position:fixed;inset:0;z-index:50;background:#071b14bd;display:none;align-items:center;justify-content:center;padding:20px}
+      .modal.open{display:flex}
+      .dialog{background:white;max-width:480px;width:100%;padding:35px;max-height:90vh;overflow:auto;position:relative}
+      .dialog h2{font-size:34px}
+      .close{position:absolute;right:15px;top:10px;background:none;border:0;font-size:28px}
+      .field{display:block;font-size:13px;font-weight:bold;margin:16px 0}
+      .field input{display:block;width:100%;border:1px solid #b9c4bc;padding:12px;margin-top:6px}
+      .check{display:flex;gap:10px;font-size:12px;margin:14px 0}
+      .check input{flex-shrink:0}
+      .status{font-size:13px;color:#9c372e;min-height:20px}
+      .consent{position:fixed;
+               bottom:16px;
+               left:16px;
+               right:16px;
+               z-index:60;
+               background:#fff;
+               box-shadow:0 5px 30px #0003;
+               padding:20px;
+               max-width:720px;
+               margin:auto;
+               display:flex;
+               gap:18px;
+               align-items:center;
+               font-size:13px}
+      .consent div{flex:1}
+      .consent button{white-space:nowrap}
+      .lightbox{position:fixed;inset:0;background:#000e;z-index:70;display:none;align-items:center;justify-content:center;padding:50px}
+      .lightbox.open{display:flex}
+      .lightbox img{max-width:95%;max-height:90%;object-fit:contain}
+      .lightbox button{position:absolute;right:20px;top:15px;background:none;border:0;color:white;font-size:35px}
+      .menu-toggle{display:none}
+      @media(max-width:800px){nav{display:none;position:absolute;top:76px;left:0;right:0;background:white;flex-direction:column;padding:22px}nav.open{display:flex}
+      .menu-toggle{display:block;border:0;background:none;font-size:24px;color:var(--green)}
+      .split,.cards{grid-template-columns:1fr}
+      .gallery{grid-template-columns:repeat(2,1fr)}
+      .package ul{columns:1}
+      .hero{min-height:600px}section{padding:65px 0}
+      .consent{flex-wrap:wrap}
+      .photo{min-height:300px}}@media(max-width:480px){.gallery{grid-template-columns:1fr}
+      .brand{font-size:19px}}
+      .brand-logo{display:block;max-width:165px;max-height:66px;width:auto;height:auto;object-fit:contain}
+      .top .wrap{min-height:88px}
+      .cards.two{grid-template-columns:repeat(2,minmax(0,1fr))}section{scroll-margin-top:90px}@media(max-width:800px){.cards.two{grid-template-columns:1fr}nav{top:88px}
+      .brand-logo{max-width:130px;max-height:62px}}
+      .photo img{transition:transform .35s}
+      .gallery .photo:hover img{transform:scale(1.035)}
+
+      /* Fotos sem cortes: preserva a imagem inteira, inclusive rostos e peixes. */
+      .photo{background:#e4e9e1}
+      .photo img{object-fit:contain;object-position:center center}
+      .card .photo{height:300px;min-height:300px}
+      .gallery .photo{height:255px;min-height:255px}
+      .gallery .photo:hover img{transform:none}
+      @media(max-width:800px){.card .photo{height:280px;min-height:280px}.gallery .photo{height:260px;min-height:260px}}
+   </style>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate" hreflang="pt-BR" href="https://www.pousadacasapantaneira.com.br/">
+<link rel="alternate" hreflang="en" href="https://www.pousadacasapantaneira.com.br/en/">
+<link rel="alternate" hreflang="x-default" href="https://www.pousadacasapantaneira.com.br/">
+<link rel="canonical" href="https://www.pousadacasapantaneira.com.br/en/">
+<style>.language-switch{font-size:12px;white-space:nowrap;color:var(--green);font-weight:bold}.language-switch a{text-decoration:underline}.language-switch [aria-current]{color:#97763f}@media(max-width:480px){.top .wrap{gap:8px}.language-switch{font-size:11px}}</style>
+</head>
+
+<body>
+<header class="top">
+   <div class="wrap">
+      <a class="brand" href="#inicio" aria-label="Casa Pantaneira — home">
+         <img src="/img/Logo Pousada Casa Pantaneira.png" alt="Pousada Casa Pantaneira logo" class="brand-logo"></a>
+         <div class="language-switch" aria-label="Language"><a href="/" data-language>PT</a> | <span aria-current="page">EN</span></div>
+         <button class="menu-toggle" aria-label="Open menu" id="menu">☰</button>
+         <nav id="nav">
+            <a href="#pesca">Sport Fishing</a>
+            <a href="#modalidades">Pairs and Groups</a>
+            <a href="#estrutura">Facilities and Rooms</a>
+            <a href="#sabores">Cuisine</a>
+            <a href="#aves">Birdwatching</a>
+            <a href="#pacotes">Packages</a>
+            <a href="#galeria">Gallery</a>
+            <a href="#localizacao">Getting Here</a>
+            <button class="btn reserve">Book Now</button>
+         </nav>
+      </div>
+   </header>
+<main>
+   <div id="inicio" class="hero" data-bg="capa">
+      <div class="wrap">
+         <span class="eyebrow">Rio São Lourenço · Mato Grosso</span>
+         <h1>The fishing trip begins long before the first cast.</h1>
+         <p>Experience sport fishing in the Pantanal, with the hospitality, flavors and natural beauty that make every trip worthwhile.</p>
+         <button class="btn alt reserve">Book my fishing trip</button>
+      </div>
+   </div>
+   
+   <section id="pesca">
+      <div class="wrap split">
+         <div>
+            <span class="eyebrow">The experience</span>
+            <h2>Sport fishing in the heart of the Pantanal</h2>
+            <p>The São Lourenço River sets the scene for days of fishing, shared moments and stories that live on long after the trip. Here, fishing is at the heart of the experience.</p>
+            <p>Boat, motor, fuel, local fishing guide and bait as specified in your package: everything arranged so you can enjoy your days on the river.</p>
+            <button class="btn reserve">Plan my fishing trip</button>
+         </div>
+         <div class="photo" data-photo="pesca"></div>
+      </div>
+   </section>
+
+   <section id="modalidades" class="soft">
+      <div class="wrap">
+         <div class="intro">
+            <span class="eyebrow">Choose your experience</span>
+            <h2>How would you like to experience your fishing trip?</h2>
+            <p>Whether fishing as a pair or with your group, explore the options and ask us about your trip.</p>
+         </div>
+         <div class="cards two">
+            <article class="card" id="dupla">
+               <div class="photo" data-photo="dupla"></div>
+               <div class="body">
+                  <h3>Fishing for two</h3>
+                  <p>For two anglers looking to enjoy days on the São Lourenço River, with a boat, motor and local guide according to the selected package.</p>
+                  <button class="btn reserve" data-interesse="Pescaria em dupla">Enquire about fishing for two</button>
+               </div>
+            </article>
+            <article class="card" id="grupos">
+               <div class="photo" data-photo="grupos"></div>
+               <div class="body">
+                  <h3>Group fishing</h3>
+                  <p>For friends, families and groups who want to share the experience of sport fishing in the Pantanal. Facilities and availability are confirmed according to group size.</p>
+                  <button class="btn reserve" data-interesse="Pescaria em grupo">Enquire about group fishing</button>
+               </div>
+            </article>
+         </div>
+      </div>
+   </section>
+
+   <section id="estrutura" class="soft">
+      <div class="wrap">
+         <div class="intro">
+            <span class="eyebrow">Comfort and hospitality</span>
+            <h2>A place to relax and enjoy</h2>
+            <p>After a day of fishing, a place to rest, chat and prepare for the next adventure.</p>
+         </div>
+         <div class="cards">
+            <article class="card">
+               <div class="photo" data-photo="quartos"></div>
+               <div class="body">
+                  <h3>Outdoor areas</h3>
+                  <p>Explore the outdoor spaces at Casa Pantaneira. Rooms have air conditioning and a mini-fridge; room photos will be added when available.</p>
+               </div>
+            </article>
+            <article class="card">
+               <div class="photo" data-photo="convivencia"></div>
+               <div class="body">
+                  <h3>Social areas</h3>
+                  <p>Spaces to gather with your group and share the day's stories.</p>
+               </div>
+            </article>
+            <article class="card">
+               <div class="photo" data-photo="barcos"></div>
+               <div class="body">
+                  <h3>More of our lodge</h3>
+                  <p>More views of the lodge. Boats and fishing support are part of the selected experience.</p>
+               </div>
+            </article>
+         </div>
+         <p class="center" style="margin-top:30px">
+            <button class="btn reserve">Check availability</button>
+         </p>
+      </div>
+   </section>
+
+   <section id="sabores">
+      <div class="wrap split">
+         <div class="photo" data-photo="comida"></div>
+         <div>
+            <span class="eyebrow">Flavors of our homeland</span>
+            <h2>Authentic local food, served with hospitality</h2>
+            <p>The flavors of Pantanal cuisine are part of the trip too. Breakfast to start the day, lunch served on the river and dinner to round it off.</p>
+            <p>Real food, a shared table and time to tell your best fishing stories.</p>
+            <button class="btn reserve">I want to experience this</button>
+         </div>
+      </div>
+   </section>
+
+   <section id="aves" class="soft">
+      <div class="wrap split">
+         <div><span class="eyebrow">Nature and discovery</span>
+            <h2>Birdwatching in the Pantanal</h2>
+            <p>For those who enjoy birdwatching, nature photography and discovering the sounds and landscapes of the Pantanal, Casa Pantaneira can be a base for a special experience.</p>
+            <p>Ask our team about accommodation and birdwatching opportunities in the area. Guided activities and specific services require advance confirmation.</p>
+            <button class="btn reserve">Enquire about accommodation</button>
+         </div>
+         <div class="photo" data-photo="aves"></div>
+      </div>
+   </section>
+
+   <section id="pacotes" class="soft">
+      <div class="wrap">
+         <div class="intro">
+            <span class="eyebrow">Your trip</span>
+            <h2>Fishing packages</h2>
+            <p>An experience with essential services included. Contact our team to arrange your booking and check available dates.</p>
+         </div>
+         <div class="package">
+            <h3>What's included in the all-inclusive package</h3>
+            <ul>
+               <li>Accommodation in an air-conditioned room with a mini-fridge</li>
+               <li>Breakfast</li>
+               <li>Lunch served on the river</li>
+               <li>Dinner and a serving of snacks</li>
+               <li>Boat and motor</li>
+               <li>Fuel for fishing</li>
+               <li>Local fishing guide</li>
+               <li>Bait, except giant earthworms (minhocuçu)</li>
+               <li>Water, soft drinks and beer according to group package terms</li>
+               <li>Swimming pool access</li>
+            </ul>
+            <p><strong>Not included:</strong> giant earthworms (minhocuçu) and spirits. The final quote confirms the terms and booked fishing days.</p>
+            <button class="btn reserve">Request my package</button>
+         </div>
+      </div>
+   </section>
+
+   <section id="galeria">
+      <div class="wrap">
+         <div class="intro"><span class="eyebrow">Real moments</span>
+            <h2>A glimpse of Casa Pantaneira</h2>
+            <p>Explore our gallery. Real photographs of our lodge, fishing trips and the flavors of the Pantanal.</p>
+         </div>
+         <div class="gallery">
+            <div class="photo" data-photo="galeria1"></div>
+            <div class="photo" data-photo="galeria2"></div>
+            <div class="photo" data-photo="galeria3"></div>
+            <div class="photo" data-photo="galeria4"></div>
+            <div class="photo" data-photo="galeria5"></div>
+            <div class="photo" data-photo="galeria6"></div>
+            <div class="photo" data-photo="galeria7"></div>
+            <div class="photo" data-photo="galeria8"></div>
+            <div class="photo" data-photo="galeria9"></div>
+         </div>
+      </div>
+   </section>
+
+   <section id="localizacao" class="soft">
+      <div class="wrap">
+         <div class="intro"><span class="eyebrow">Where we are</span>
+            <h2>Your journey to the Pantanal</h2>
+            <p>We are in the São Lourenço River region of Mato Grosso. Contact our team for travel directions before your trip.</p>
+         </div>
+         <div class="map">
+            <iframe title="Map of Pousada Casa Pantaneira" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=-16.736133,-55.551708&z=13&output=embed"></iframe>
+         </div>
+      </div>
+   </section>
+
+   <section class="dark cta center">
+      <div class="wrap">
+         <span class="eyebrow">The next story could be yours</span>
+         <h2>The Pantanal is waiting for you.</h2>
+         <p>Choose your dates and talk to our team to plan your fishing trip.</p>
+         <button class="btn alt reserve">Book my fishing trip</button>
+      </div>
+   </section>
+</main>
+
+   <footer class="footer">
+      <div class="wrap">
+         <span>© <span id="year"></span> Pousada Casa Pantaneira · Rio São Lourenço, MT</span>
+         <span>Sport fishing · Pantanal hospitality</span>
+      </div>
+   </footer>
+
+   <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="form-title">
+      <div class="dialog">
+         <button class="close" id="close" aria-label="Close">×</button>
+         <span class="eyebrow">Your fishing trip starts here</span>
+         <h2 id="form-title">Let's talk!</h2>
+         <p>Enter your details to contact us via WhatsApp. Your registration must be confirmed before you are redirected.</p>
+         <form id="lead-form">
+            <label class="field">Full name *<input name="nome" required autocomplete="name" maxlength="120"></label>
+            <label class="field">Email *<input type="email" name="email" required autocomplete="email" maxlength="200"></label>
+            <label class="field">WhatsApp with country and area code *<input name="whatsapp" type="tel" required autocomplete="tel" inputmode="tel" minlength="7" maxlength="20"></label>
+            <label class="check">
+               <input type="checkbox" required name="privacidade">
+               <span>I agree to the use of my data to receive the assistance requested via WhatsApp. *</span>
+            </label>
+            <label class="check">
+               <input type="checkbox" name="marketing">
+               <span>I would like to receive news and offers by email or WhatsApp (optional).</span>
+            </label>
+            <p class="status" id="status" role="status"></p>
+            <button class="btn" type="submit" id="submit">Continue to WhatsApp</button>
+         </form>
+      </div>
+   </div>
+
+   <div class="lightbox" id="lightbox">
+      <button id="lightbox-close" aria-label="Close image">×</button>
+      <img id="lightbox-img" alt="Photograph of Casa Pantaneira">
+   </div>
+
+   <div class="consent" id="consent">
+      <div>
+         <strong>Privacy and cookies</strong>
+         <br>We use Google and Meta measurement technologies only with your permission. You may continue without accepting.
+      </div>
+      <button class="btn" id="accept">Accept</button>
+      <button class="btn" style="background:#66756c" id="reject">Decline</button>
+   </div>
+<script>
+/* =============================================================
+   EDITE AQUI AS FOTOS. Coloque os arquivos na pasta img/.
+   Exemplo: capa: '/img/minha-foto-da-pousada.jpg'
+   Deixe '' para mostrar o espaço reservado.
+   ============================================================= */
+const FOTOS = {
+  capa: '/img/Estrutura_externa_Pousada_Casa_Pantaneira.jpg',
+  pesca: '/img/Pescador_peixe_pintado.jpg',
+  dupla: '/img/Casal_pescador_peixe_jau.JPEG',
+  grupos: '/img/Grupo_Pesca_Esportiva_Pousada_Casa_Pantaneira.JPEG',
+  quartos: '/img/Estrutura_externa_Pousada_Casa_Pantaneira.jpg',
+  convivencia: '/img/Estrutura_externa_Pousada_Casa_Pantaneira_1.jpg',
+  barcos: '/img/Estrutura_externa_Pousada_Casa_Pantaneira_2.JPEG',
+  comida: '/img/Alimentacao.JPEG',
+  aves: '/img/Tuiuiu_bird.JPEG',
+  galeria1: '/img/Fachadinha_com_Arara_Sujeira_atra%23U00e7%23U00e3o_da_Pousada_Casa_Pantaneira.JPEG',
+  galeria2: '/img/Pescadora_peixe_caxara.JPEG',
+  galeria3: '/img/Grupo_Pesca_Esportiva_Pousada_Casa_Pantaneira_1.JPEG',
+  galeria4: '/img/Pescador_peixe_pacu.jpg',
+  galeria5: '/img/Mutum_bird.JPEG',
+  galeria6: '/img/Pai_e_Filho_pescador_jau_Pousada_Casa_Pantaneira.JPEG',
+  galeria7: '/img/Grupo_Pesca_Esportiva_Pousada_Casa_Pantaneira_6.JPEG',
+  galeria8: '/img/Pescadora_peixe_jau.JPEG',
+  galeria9: '/img/Estrutura_externa_Pousada_Casa_Pantaneira_2.JPEG'
+};
+/* =============================================================
+   CONFIGURAÇÃO DE LEADS: informe a URL HTTPS de um serviço
+   (ex.: Apps Script / backend) que receba POST JSON e retorne
+   JSON {"ok":true} SOMENTE depois de salvar os dados.
+   Sem isso, o formulário NÃO redireciona para evitar perder leads.
+   ============================================================= */
+const LEAD_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxxQMvFu5Tx2DDKwCETnedFo0xoTOgMhdyIpzk6tG6HsKo0wG7HoCkrufSoOI2ol1m6/exec';
+const WHATSAPP_DESTINO = '5566999181900';
+const GTM_ID = 'GTM-WNDQP3Q4';
+const META_PIXEL_ID = '1815501306368920';
+const labels={capa:'Main lodge photo',
+               pesca:'Sport fishing photo',
+               dupla:'Fishing for two photo',
+               grupos:'Group fishing photo',
+               quartos:'Lodge outdoor area photo',
+               convivencia:'Lodge facilities photo',
+               barcos:'Lodge outdoor spaces photo',
+               comida:'Pantanal cuisine photo',
+               aves:'Pantanal birds photo',
+               galeria1:'Gallery · Photo 1',
+               galeria2:'Gallery · Photo 2',
+               galeria3:'Gallery · Photo 3',
+               galeria4:'Gallery · Photo 4',
+               galeria5:'Gallery · Photo 5',
+               galeria6:'Gallery · Photo 6',
+               galeria7:'Gallery · Facilities 1',
+               galeria8:'Gallery · Facilities 2',
+               galeria9:'Gallery · Facilities 3'};
+function addImage(el,key){
+         const src=FOTOS[key];
+         if(src){if(key==='capa'){el.style.backgroundImage=`linear-gradient(90deg,#0a211bd9,#0a211b44),
+            url("${src.replaceAll('"','%22')}")`;
+            el.classList.add('has-img')}
+            else{const im=document.createElement('img');
+            im.src=src;
+            im.alt=labels[key];
+            im.loading='lazy';
+            im.onerror=()=>{im.remove();
+               placeholder(el,key)};
+               el.append(im);
+               if(key.startsWith('galeria')){el.tabIndex=0;
+                  el.setAttribute('role','button');
+                  el.setAttribute('aria-label','Enlarge '+labels[key]);
+                  el.addEventListener('click',()=>showLightbox(src));
+                  el.addEventListener('keydown',e=>{if(e.key==='Enter')showLightbox(src)})}}}
+                  else if(key!=='capa')placeholder(el,key)}
+function placeholder(el,key){
+         const d=document
+         .createElement('div');d.className='placeholder';d.innerHTML='<strong>Casa Pantaneira</strong><span>'+labels[key]+'<br>Add the image in the FOTOS configuration</span>';el.append(d)}
+         document.querySelectorAll('[data-photo]').forEach(el=>addImage(el,el.dataset.photo));
+         addImage(document.querySelector('[data-bg]'),'capa');document.getElementById('year').textContent=new Date().getFullYear();
+         document.getElementById('menu').onclick=()=>document.getElementById('nav').classList.toggle('open');document.querySelectorAll('nav a')
+         .forEach(a=>a.onclick=()=>document.getElementById('nav').classList.remove('open'));
+         const modal=document.getElementById('modal');let interesseAtual="Consulta de pescaria";
+            document.querySelectorAll('.reserve').forEach(b=>b.onclick=()=>{interesseAtual=b.dataset.interesse||(b.closest("#aves")?"Birdwatching":"Consulta de pescaria");
+            modal.classList.add('open');
+            document.getElementById('status').textContent='';
+            document.getElementById('nav').classList.remove('open')});
+            document.getElementById('close').onclick=()=>modal.classList.remove('open');
+            modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('open')});
+      function showLightbox(src){document.getElementById('lightbox-img').src=src;
+         document.getElementById('lightbox').classList.add('open')}
+         document.getElementById('lightbox-close').onclick=()=>document.getElementById('lightbox').classList.remove('open');
+         document.addEventListener('keydown',e=>{if(e.key==='Escape'){modal.classList.remove('open');
+         document.getElementById('lightbox').classList.remove('open')}});
+
+/* Tags carregadas apenas após consentimento. Não configurar o mesmo Pixel novamente dentro do GTM. */
+      function loadTags(){
+         if(window.__tagsLoaded)return;
+         window.__tagsLoaded=true;
+         window.dataLayer=window.dataLayer||[];
+         window.dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});
+         const g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtm.js?id='+encodeURIComponent(GTM_ID);
+         document.head.append(g);
+         // GA4: inicializado somente após o consentimento de métricas.
+         // Não crie outra tag de configuração GA4 no GTM para evitar page_view duplicado.
+         window.dataLayer=window.dataLayer||[];
+         window.gtag=window.gtag||function(){window.dataLayer.push(arguments)};
+         window.gtag('js',new Date());
+         window.gtag('config','G-R7V92PR0NN');
+         const ga4=document.createElement('script');
+         ga4.async=true;
+         ga4.src='https://www.googletagmanager.com/gtag/js?id=G-R7V92PR0NN';
+         document.head.append(ga4);
+         !function(f,b,e,v,n,t,s){
+            if(f.fbq)
+            return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+               if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b
+                  .createElement(e);t.async=!0;t.src=v;s=b
+                  .getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+                  fbq('init',META_PIXEL_ID);
+                  fbq('track','PageView')}
+         const consent=document
+             .getElementById('consent');
+             function setConsent(v){
+                  localStorage.setItem('cp_tracking_consent',v);
+                  consent.style.display='none';
+                  if(v==='yes')loadTags()}document
+                     .getElementById('accept')
+                     .onclick=()=>setConsent('yes');document
+                        .getElementById('reject')
+                        .onclick=()=>setConsent('no');
+                  const savedConsent=localStorage
+                     .getItem('cp_tracking_consent');
+                     if(savedConsent){consent.style.display='none';
+                     if(savedConsent==='yes')loadTags()}
+         const form=document.getElementById('lead-form');
+         let enviandoLead=false;
+         form.addEventListener('submit',e=>{
+            e.preventDefault();
+            if(enviandoLead)return;
+            const status=document.getElementById('status');
+            const btn=document.getElementById('submit');
+            const dados={
+               nome:form.elements['nome'].value.trim(),
+               email:form.elements['email'].value.trim(),
+               whatsapp:form.elements['whatsapp'].value.trim(),
+               privacidade:form.elements['privacidade'].checked,
+               marketing:form.elements['marketing'].checked,
+               interesse:interesseAtual,
+               origem:'site-casa-pantaneira',
+               pagina:location.href,
+               utm_source:new URLSearchParams(location.search).get('utm_source')||'',
+               utm_campaign:new URLSearchParams(location.search).get('utm_campaign')||'',
+               utm_medium:new URLSearchParams(location.search).get('utm_medium')||'',
+               utm_content:new URLSearchParams(location.search).get('utm_content')||''
+            };
+            if(!dados.privacidade || !dados.nome || !dados.email || dados.whatsapp.replace(/\D/g,'').length<7){
+               status.textContent='Check your details and privacy consent.';return;
+            }
+            enviandoLead=true;btn.disabled=true;
+            status.textContent='Registering your contact details...';
+            const requestId=(crypto.randomUUID?crypto.randomUUID():String(Date.now())+'-'+Math.random().toString(36).slice(2));
+            const frame=document.createElement('iframe');
+            frame.name='cp-lead-'+requestId.replace(/[^a-zA-Z0-9-]/g,'');
+            frame.style.display='none';
+            frame.setAttribute('title','Registration submission');
+            document.body.appendChild(frame);
+            const postForm=document.createElement('form');
+            postForm.method='POST';postForm.action=LEAD_ENDPOINT;postForm.target=frame.name;
+            postForm.style.display='none';
+            const campos={...dados,privacidade:String(dados.privacidade),marketing:String(dados.marketing),requestId};
+            for(const [key,value] of Object.entries(campos)){
+               const input=document.createElement('input');input.type='hidden';input.name=key;input.value=value;
+               postForm.appendChild(input);
+            }
+            document.body.appendChild(postForm);
+            // O HTML Service do Google usa iframes internos; postMessage pode não chegar ao pai.
+            // Consultamos o ID de envio via JSONP (GET) até o servidor confirmar a gravação.
+            let terminado=false, tentativas=0, consultaAtual=null;
+            const callbackName='cpLeadCallback_'+requestId.replace(/-/g,'_');
+            const timeout=setTimeout(()=>encerrar(false),20000);
+            function limparConsulta(){
+               if(consultaAtual){consultaAtual.remove();consultaAtual=null;}
+               try{delete window[callbackName];}catch(e){window[callbackName]=undefined;}
+            }
+            function encerrar(sucesso,idLead){
+               if(terminado)return;
+               terminado=true;clearTimeout(timeout);limparConsulta();
+               postForm.remove();setTimeout(()=>frame.remove(),1000);
+               if(!sucesso){
+                  enviandoLead=false;btn.disabled=false;
+                  status.textContent='We could not confirm your registration. Please contact our team before submitting again.';
+                  return;
+               }
+               status.textContent='Registration confirmed! Opening WhatsApp...';
+               if(window.__tagsLoaded){
+                  window.dataLayer?.push({event:'lead_registrado',interesse:dados.interesse,lead_id:idLead});
+                  if(typeof window.gtag==='function')window.gtag('event','generate_lead',{method:'website_form',interesse:dados.interesse});
+                  if(typeof window.fbq==='function')window.fbq('track','Lead');
+               }
+               const msg=`Hello! My name is ${dados.nome}. I filled out the website form and would like information about ${({'Pescaria em dupla':'fishing for two','Pescaria em grupo':'group fishing','Birdwatching':'birdwatching','Consulta de pescaria':'fishing trips'})[interesseAtual] || 'fishing trips'} at Casa Pantaneira.`;
+               location.assign('https://wa.me/'+WHATSAPP_DESTINO+'?text='+encodeURIComponent(msg));
+            }
+            function consultar(){
+               if(terminado)return;
+               tentativas++;
+               limparConsulta();
+               window[callbackName]=res=>{
+                  if(terminado || res.requestId!==requestId)return;
+                  if(res.ok===true && res.idLead){encerrar(true,res.idLead);return;}
+                  if(tentativas<12)setTimeout(consultar,1100);
+               };
+               const script=document.createElement('script');
+               consultaAtual=script;
+               script.onerror=()=>{if(!terminado && tentativas<12)setTimeout(consultar,1100);};
+               script.src=LEAD_ENDPOINT+'?requestId='+encodeURIComponent(requestId)+'&callback='+encodeURIComponent(callbackName)+'&t='+Date.now();
+               document.body.appendChild(script);
+            }
+            postForm.submit();
+            setTimeout(consultar,900);
+         });
+document.querySelectorAll('[data-language]').forEach(a=>{a.href=a.getAttribute('href')+location.search+location.hash;});
+</script>
+</body>
+</html>
